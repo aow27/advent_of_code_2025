@@ -9,7 +9,7 @@ download_advent <- function(year,
                             day,
                             read_in = TRUE,
                             sample = FALSE,
-                            funct,
+                            funct = readr::read_lines,
                             ...){
   
   if(file.exists(glue::glue('data/input{year}_{day}.txt'))){
