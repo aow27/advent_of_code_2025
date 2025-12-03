@@ -33,7 +33,7 @@ download_advent <- function(year,
     
   }
   
-  if(exists('cookie')) rm(cookie, envir = .GlobalEnv)
+  if(exists('cookie')) rm(cookie)
   
   input <- funct(glue::glue('data/input{year}_{day}.txt'), ...)
   
