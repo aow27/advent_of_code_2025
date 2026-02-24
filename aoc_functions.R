@@ -23,7 +23,7 @@ download_advent <- function(year,
       break
     }
     
-    cookie <- read_lines('cookie.txt')
+    cookie <- readr::read_lines('cookie.txt')
     
     glue::glue('curl "https://adventofcode.com/{year}/day/{day}/input" -H "cookie: session={cookie}" -o "data/input{year}_{day}.txt" 2>/dev/null') %>% 
       system()
